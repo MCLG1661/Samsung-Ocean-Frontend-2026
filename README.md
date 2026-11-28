@@ -12,7 +12,7 @@
 
 Aplicação frontend desenvolvida com React e TypeScript para explorar personagens do universo de Rick and Morty por meio de integração com uma API REST.
 
-## English overview
+## English Overview
 
 Rick and Morty Explorer is a React and TypeScript learning project that fetches character data from a REST API. The interface lets users browse and search characters from the series.
 
