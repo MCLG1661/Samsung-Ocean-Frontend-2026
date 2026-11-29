@@ -56,8 +56,9 @@ export default function Home() {
     loadCharacters();
   }, []);
 
+  const searchTerm = search.trim().toLowerCase();
   const filteredCharacters = characters.filter((character) =>
-    character.name.toLowerCase().includes(search.toLowerCase())
+    character.name.toLowerCase().includes(searchTerm)
   );
 
   return (
