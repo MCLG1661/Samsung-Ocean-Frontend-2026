@@ -8,7 +8,7 @@
 ![React Router](https://img.shields.io/badge/React%20Router-Routing-CA4245?logo=reactrouter&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-Styling-06B6D4?logo=tailwindcss&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Container-2496ED?logo=docker&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen) 
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen) 
 
 Aplicação frontend desenvolvida com React e TypeScript para explorar personagens do universo de Rick and Morty por meio de integração com uma API REST.
 
