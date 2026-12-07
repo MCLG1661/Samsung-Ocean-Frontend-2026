@@ -2,13 +2,13 @@
 
 *Introdução ao Desenvolvimento Front-end com ReactJS*
 
-![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-Language-3178C6?logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite&logoColor=white)
-![React Router](https://img.shields.io/badge/React%20Router-Routing-CA4245?logo=reactrouter&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-Styling-06B6D4?logo=tailwindcss&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Container-2496ED?logo=docker&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen) 
+![React](docs/badges/badge-8b5d68a937ec4839d806.svg)
+![TypeScript](docs/badges/badge-d6bb19de4baa77b93c32.svg)
+![Vite](docs/badges/badge-565eb805899ce717b7bf.svg)
+![React Router](docs/badges/badge-778b11f88509f22eb65d.svg)
+![Tailwind CSS](docs/badges/badge-aa4a4106e3742496c079.svg)
+![Docker](docs/badges/badge-c87da9aecebdd14f19ff.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg) 
 
 Aplicação frontend desenvolvida com React e TypeScript para explorar personagens do universo de Rick and Morty por meio de integração com uma API REST.
 
